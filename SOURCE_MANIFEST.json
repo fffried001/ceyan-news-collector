@@ -62,5 +62,15 @@
       "source_sha256": "12a56884078469c5eb7a0331990ee4d961fa3da56f62f5c510d88e5512f46858"
     }
   },
-  "normalization": "Line endings normalized to LF; source_sha256 is original module bytes, sha256 is exported module bytes."
+  "normalization": "Line endings normalized to LF; source_sha256 is original module bytes, sha256 is exported module bytes.",
+  "package_version": "0.2.0",
+  "optional_components": {
+    "x_session": {
+      "dependency": "twscrape==0.21.1",
+      "installation": "pip install .[x]",
+      "wrapper": "src/ceyan_news_collector/x_session.py",
+      "sha256": "4c5183766d885f865bfd31b8548b0b193990c2c639108fd12717664bc86570d6",
+      "credentials_in_package": false
+    }
+  }
 }

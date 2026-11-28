@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ceyan-news-collector"
-version = "0.1.1"
+version = "0.2.0"
 description = "Bounded public financial news collection with explicit provenance and version history"
 readme = "README.md"
 license = "MIT"
@@ -20,6 +20,7 @@ Issues = "https://github.com/fffried001/ceyan-news-collector/issues"
 
 [project.optional-dependencies]
 pdf = ["pypdf>=5,<7"]
+x = ["twscrape==0.21.1"]
 test = ["pytest>=8,<10"]
 
 [project.scripts]

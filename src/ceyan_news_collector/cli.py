@@ -17,7 +17,7 @@ def emit(value):
 def main(argv=None):
     if hasattr(sys.stdout, 'reconfigure'):
         sys.stdout.reconfigure(encoding='utf-8')
-    parser = argparse.ArgumentParser(description='策研公开资讯采集工具；无模型调用、账号登录或发布功能。')
+    parser = argparse.ArgumentParser(description='公开资讯采集工具；按来源运行，无模型调用，X登录采集为可选功能。')
     commands = parser.add_subparsers(dest='command', required=True)
     commands.add_parser('sources', help='列出来源ID、启用状态和覆盖范围')
     run = commands.add_parser('collect', help='按指定来源采集一次，保留游标和历史版本')
@@ -25,6 +25,13 @@ def main(argv=None):
     run.add_argument('--config', type=Path)
     run.add_argument('--db', type=Path, default=Path('data/news.sqlite3'))
     run.add_argument('--force', action='store_true', help='忽略本地来源间隔；只用于人工复核')
+    xrun = commands.add_parser('x-collect', help='用自己的X登录会话采集指定公开账号；需要安装.[x]')
+    xrun.add_argument('--account', default='ReutersBiz')
+    xrun.add_argument('--limit', type=int, default=40, help='每轮最多检查的时间线记录数，1至100')
+    xrun.add_argument('--seconds', type=int, default=60, help='本轮网络读取超时，10至90秒')
+    xrun.add_argument('--interval', type=int, default=300, help='来源最小重访间隔，60至86400秒')
+    xrun.add_argument('--db', type=Path, default=Path('data/news.sqlite3'))
+    xrun.add_argument('--force', action='store_true', help='仅用于人工复核，忽略本地重访间隔')
     for name in ['search', 'export']:
         p = commands.add_parser(name)
         p.add_argument('--db', type=Path, default=Path('data/news.sqlite3'))
@@ -42,6 +49,11 @@ def main(argv=None):
     try:
         if args.command == 'sources':
             emit(list_sources())
+        elif args.command == 'x-collect':
+            from .x_session import collect_x
+            value = collect_x(args.account, args.db, args.limit, args.seconds, args.interval, args.force)
+            emit(value)
+            return 1 if value.get('error') else 0
         elif args.command == 'collect':
             selected = list(args.source)
             if args.config:
@@ -94,6 +106,9 @@ def main(argv=None):
     except (ValueError, OSError) as error:
         print(str(error), file=sys.stderr)
         return 2
+    except (EOFError, KeyboardInterrupt):
+        print('已取消本机输入。', file=sys.stderr)
+        return 130
 
 
 if __name__ == '__main__':
