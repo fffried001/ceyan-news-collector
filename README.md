@@ -1,5 +1,7 @@
 # 公开资讯采集工具
 
+作者：[JiaminFeng](https://github.com/fffried001)。工具来自策研（CeyanAI）的资讯采集实践；策研是 AI 赋能二级市场的解决方案提供者。
+
 用 Python 按需采集公开资讯，保存历史版本，查询并导出 JSONL。日常采集由程序完成，不调用大模型、不消耗模型 token。需要个性化时，把这个仓库交给 AI，告诉它你要哪些来源、哪些账号、什么频率和输出格式，让它调整配置或代码。
 
 内置 60 个来源/栏目登记，包括财联社、华尔街见闻、东方财富、同花顺、巨潮资讯、路透标题索引与公开转载正文等；另有可选的 X 登录采集。**默认不会全部抓取，必须自己选择来源。** 完整目录见 [SOURCES.md](SOURCES.md)，网站当前是否可用以实际采集回执为准。
@@ -114,6 +116,6 @@ AI 修改代码、解释问题时，可能使用你所选 AI 工具的额度；�
 
 ## 作者与联系方式
 
-作者：[JiaminFeng](https://github.com/fffried001)。工具来自策研（CeyanAI）的资讯采集实践；策研提供市场观察与研究资料整理工具。官网：[ceyanai.com](https://ceyanai.com/)。扫码添加作者微信，交流工具使用与来源接入。
+作者：[JiaminFeng](https://github.com/fffried001)。工具来自策研（CeyanAI）的资讯采集实践；策研是 AI 赋能二级市场的解决方案提供者。官网：[www.ceyan.ai](https://www.ceyan.ai/) · [ceyanai.com](https://ceyanai.com/)。扫码添加作者微信，交流工具使用与来源接入。
 
 <img src="docs/assets/wechat-qr.jpg" alt="作者微信二维码" width="240">
