@@ -1,0 +1,66 @@
+{
+  "extracted_at": "2026-11-28",
+  "source_modules": {
+    "domain.py": {
+      "sha256": "a25e017e57311afc4998e99c24da46b8b0383808d43f283dcb43d61e8c91aee7",
+      "origin": "backend/ceyan/news_radar/domain.py",
+      "source_sha256": "31c93350f97d42713e01a070680aabc92cca042c887a2eebd2dfecf6fa57c49f"
+    },
+    "sources.py": {
+      "sha256": "82c5fc421624f21a1ed5d17bf9f933aa4f1546591944c96f4afb9e24e65204bb",
+      "origin": "backend/ceyan/news_radar/sources.py",
+      "source_sha256": "b9c9da4a1836349cd6b5ece41ac6a03e3cb7ca9c587175eae806c5f14bd611e5"
+    },
+    "ingestion_sources.py": {
+      "sha256": "eccab2f54e1e8af63084e7cbe1abe451bdb66c498909a1531d25ea9eb260f6d6",
+      "origin": "backend/ceyan/news_radar/ingestion_sources.py",
+      "source_sha256": "9a0ed7bf8ef769882f9c15b1c0ce57c446634d5947c9be747c10d11d56f4cb2b"
+    },
+    "industry_sources.py": {
+      "sha256": "d952bb9ccaa1d92305a1bd79fbc41500c67288fdbe6962e4929b176f4ea04a32",
+      "origin": "backend/ceyan/news_radar/industry_sources.py",
+      "source_sha256": "d952bb9ccaa1d92305a1bd79fbc41500c67288fdbe6962e4929b176f4ea04a32"
+    },
+    "market_sources.py": {
+      "sha256": "0e4712fe7f00c4e7cbc81253c9ea989e36bb7bececd648a93ba47f0d2dc2ba20",
+      "origin": "backend/ceyan/news_radar/market_sources.py",
+      "source_sha256": "0e4712fe7f00c4e7cbc81253c9ea989e36bb7bececd648a93ba47f0d2dc2ba20"
+    },
+    "curated_sources.py": {
+      "sha256": "3eee7738b6609040edf478a936953e7fac679f2df1b1e0de91a41afee232f098",
+      "origin": "backend/ceyan/news_radar/curated_sources.py",
+      "source_sha256": "3eee7738b6609040edf478a936953e7fac679f2df1b1e0de91a41afee232f098"
+    },
+    "bloomberg_sources.py": {
+      "sha256": "a0d0d7cbda4c43b94a5132342d0e8de32443f35d9ec49b0efaec87824676a139",
+      "origin": "backend/ceyan/news_radar/bloomberg_sources.py",
+      "source_sha256": "a0d0d7cbda4c43b94a5132342d0e8de32443f35d9ec49b0efaec87824676a139"
+    },
+    "reuters_sources.py": {
+      "sha256": "e0ec8cce65023facfe6a6a8f9f935e799d352277f24498f43d4e94c82b13b204",
+      "origin": "backend/ceyan/news_radar/reuters_sources.py",
+      "source_sha256": "e0ec8cce65023facfe6a6a8f9f935e799d352277f24498f43d4e94c82b13b204"
+    },
+    "x_source.py": {
+      "sha256": "f3971a552192d61e948d7d9236c28081b33867ec21fc12b6b839cad389027321",
+      "origin": "backend/ceyan/news_radar/x_source.py",
+      "source_sha256": "f3971a552192d61e948d7d9236c28081b33867ec21fc12b6b839cad389027321"
+    },
+    "x_public_source.py": {
+      "sha256": "daa3ea1b6625a3cc05c7902434ea1566544367421498e5404ba47b640e0998f9",
+      "origin": "backend/ceyan/news_radar/x_public_source.py",
+      "source_sha256": "daa3ea1b6625a3cc05c7902434ea1566544367421498e5404ba47b640e0998f9"
+    },
+    "reuters_public_bodies.py": {
+      "sha256": "4bfcdc9d69e7765ac9a2c835366e94c8af04e91b8b222b1d6e6a37106c71945b",
+      "origin": "backend/ceyan/news_radar/reuters_public_bodies.py",
+      "source_sha256": "4bfcdc9d69e7765ac9a2c835366e94c8af04e91b8b222b1d6e6a37106c71945b"
+    },
+    "reuters_cna_source.py": {
+      "sha256": "12a56884078469c5eb7a0331990ee4d961fa3da56f62f5c510d88e5512f46858",
+      "origin": "backend/ceyan/news_radar/reuters_cna_source.py",
+      "source_sha256": "12a56884078469c5eb7a0331990ee4d961fa3da56f62f5c510d88e5512f46858"
+    }
+  },
+  "normalization": "Line endings normalized to LF; source_sha256 is original module bytes, sha256 is exported module bytes."
+}

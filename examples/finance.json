@@ -1,0 +1,8 @@
+{
+  "sources": [
+    "reuters_google_rss",
+    "reuters_cna_business",
+    "x_public_reutersbiz",
+    "x_public_business"
+  ]
+}

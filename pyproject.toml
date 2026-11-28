@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ceyan-news-collector"
+version = "0.1.1"
+description = "Bounded public financial news collection with explicit provenance and version history"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+authors = [{name = "JiaminFeng"}]
+requires-python = ">=3.11"
+dependencies = ["httpx>=0.28,<0.29", "pydantic>=2.13,<3", "tzdata>=2025.2"]
+
+[project.urls]
+Homepage = "https://ceyanai.com/"
+Repository = "https://github.com/fffried001/ceyan-news-collector"
+Issues = "https://github.com/fffried001/ceyan-news-collector/issues"
+
+[project.optional-dependencies]
+pdf = ["pypdf>=5,<7"]
+test = ["pytest>=8,<10"]
+
+[project.scripts]
+ceyan-news = "ceyan_news_collector.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
