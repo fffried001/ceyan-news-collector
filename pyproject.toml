@@ -14,7 +14,8 @@ requires-python = ">=3.11"
 dependencies = ["httpx>=0.28,<0.29", "pydantic>=2.13,<3", "tzdata>=2025.2"]
 
 [project.urls]
-Homepage = "https://ceyanai.com/"
+Homepage = "https://www.ceyan.ai/"
+Product = "https://ceyanai.com/"
 Repository = "https://github.com/fffried001/ceyan-news-collector"
 Issues = "https://github.com/fffried001/ceyan-news-collector/issues"
 

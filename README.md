@@ -123,6 +123,11 @@ AI 修改代码、解释问题时，可能使用你所选 AI 工具的额度；�
 
 ## 作者与联系方式
 
-作者：[JiaminFeng](https://github.com/fffried001)。工具来自策研（CeyanAI）的资讯采集实践；策研是 AI 赋能二级市场的解决方案提供者。官网：[www.ceyan.ai](https://www.ceyan.ai/) · [ceyanai.com](https://ceyanai.com/)。扫码添加作者微信，交流工具使用与来源接入。
+作者：[JiaminFeng](https://github.com/fffried001)。工具来自策研（CeyanAI）的资讯采集实践；策研是 AI 赋能二级市场的解决方案提供者。
+
+- 策研总官网：[www.ceyan.ai](https://www.ceyan.ai/)
+- 产品官网：[ceyanai.com](https://ceyanai.com/)
+
+扫码添加作者微信，交流工具使用与来源接入。
 
 <img src="docs/assets/wechat-qr.jpg" alt="作者微信二维码" width="240">
